@@ -5,7 +5,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2
 COPY requirements-web.txt .
 RUN python -m pip install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu
 RUN python -m pip install --no-cache-dir -r requirements-web.txt
-COPY website/app.py website/index.html ./website/
+COPY app.py index.html ./website/
 COPY yolov8n.pt ./
 
 EXPOSE 5000
