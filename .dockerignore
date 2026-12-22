@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!requirements-web.txt
+!website/
+!website/app.py
+!website/index.html
+!yolov8n.pt

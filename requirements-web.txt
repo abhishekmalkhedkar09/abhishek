@@ -1,0 +1,6 @@
+flask
+gunicorn
+opencv-python
+numpy
+ultralytics
+imageio-ffmpeg
